@@ -1,0 +1,18 @@
+{
+  "ide": {
+    "hasSeenNudge": true
+  },
+  "mcpServers": {
+    "mercadona-processing": {
+      "httpUrl": "https://mercadona-processing-invoices-207353481395.europe-west1.run.app/mcp/",
+      "headers": {
+        "Authorization": "Bearer $ID_TOKEN"
+      }
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "cloud-shell"
+    }
+  }
+}
