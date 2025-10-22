@@ -1,0 +1,1312 @@
+[2025-10-17 18:00:14][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:00:14][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:00:14][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:00:14][INFO]: EStoy en la fruta
+[2025-10-17 18:00:14][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:00:14][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:00:14][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:00:14][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:03:59][INFO]:  MCP server started on port
+[2025-10-17 18:03:59][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:03:59][INFO]: EStoy en la fruta
+[2025-10-17 18:03:59][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:03:59][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:03:59][INFO]: EStoy en la fruta
+[2025-10-17 18:03:59][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:03:59][INFO]: EStoy en el PESCADO
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:03:59][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:03:59][INFO]: Estos son los item, quantity, p_unit, import [] 0,790 9,75 7,70
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:03:59][INFO]: EStoy en la fruta
+[2025-10-17 18:03:59][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:03:59][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:03:59][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:03:59][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:03:59][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:10:07][INFO]:  MCP server started on port
+[2025-10-17 18:10:07][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:10:07][INFO]: EStoy en la fruta
+[2025-10-17 18:10:07][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:10:07][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:10:07][INFO]: EStoy en la fruta
+[2025-10-17 18:10:07][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:10:07][INFO]: EStoy en el PESCADO
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:10:07][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:10:07][INFO]: Estos son los item, quantity, p_unit, import [] 0,790 9,75 7,70
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:10:07][INFO]: EStoy en la fruta
+[2025-10-17 18:10:07][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:10:07][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:10:07][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:10:07][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:10:07][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:12:59][INFO]:  MCP server started on port
+[2025-10-17 18:12:59][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:12:59][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:12:59][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:12:59][INFO]: EStoy en la fruta
+[2025-10-17 18:12:59][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:12:59][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:12:59][ERROR]: Error processing invoices/20251013 Mercadona 67,34 €.pdf: cannot access local variable 'item' where it is not associated with a value
+[2025-10-17 18:12:59][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:12:59][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:13:26][INFO]:  MCP server started on port
+[2025-10-17 18:13:26][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:13:26][INFO]: EStoy en la fruta
+[2025-10-17 18:13:26][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:13:26][INFO]: EStoy en la fruta
+[2025-10-17 18:13:26][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:13:26][INFO]: EStoy en el PESCADO
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:13:26][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import [] 0,790 9,75 7,70
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:13:26][INFO]: EStoy en la fruta
+[2025-10-17 18:13:26][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:13:26][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:13:26][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:13:26][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:13:26][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:15:15][INFO]:  MCP server started on port
+[2025-10-17 18:15:15][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:15:15][INFO]: EStoy en la fruta
+[2025-10-17 18:15:15][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:15:15][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:15:15][INFO]: EStoy en la fruta
+[2025-10-17 18:15:15][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:15:15][INFO]: EStoy en el PESCADO
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:15:15][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:15:15][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import [] 0,790 9,75 7,70
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:15:15][INFO]: EStoy en la fruta
+[2025-10-17 18:15:15][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:15:15][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:15:15][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:15:15][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:15:15][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:15:15][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:17:53][INFO]:  MCP server started on port
+[2025-10-17 18:17:53][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: EStoy en la fruta
+[2025-10-17 18:17:53][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: EStoy en la fruta
+[2025-10-17 18:17:53][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: EStoy en el PESCADO
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import [] 0,790 9,75 7,70
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta False
+[2025-10-17 18:17:53][INFO]: EStoy en la fruta
+[2025-10-17 18:17:53][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:17:53][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:17:53][INFO]: Esta es el valoe de pescado_fruta True
+[2025-10-17 18:17:53][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:17:53][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:17:53][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:17:53][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:20:01][INFO]:  MCP server started on port
+[2025-10-17 18:20:01][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: EStoy en la fruta
+[2025-10-17 18:20:01][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: EStoy en la fruta
+[2025-10-17 18:20:01][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: EStoy en el PESCADO
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:20:01][INFO]: EStoy en la fruta
+[2025-10-17 18:20:01][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:20:01][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:20:01][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:20:01][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:20:01][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:20:01][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:20:01][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:24:27][INFO]:  MCP server started on port
+[2025-10-17 18:24:27][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: EStoy en la fruta
+[2025-10-17 18:24:27][INFO]: Esta es el item_pescado_fruta ['1CERVEZA']
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import ['1CERVEZA'] 3TOM. ARTESANA 6,00
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: EStoy en la fruta
+[2025-10-17 18:24:27][INFO]: Esta es el item_pescado_fruta ['1MACARRON']
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: EStoy en el PESCADO
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:24:27][INFO]: EStoy en la fruta
+[2025-10-17 18:24:27][INFO]: Esta es el item_pescado_fruta []
+[2025-10-17 18:24:27][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:24:27][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:24:27][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import [] 1,082 2,90 3,14
+[2025-10-17 18:24:27][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:24:27][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:24:27][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:26:04][INFO]:  MCP server started on port
+[2025-10-17 18:26:04][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: EStoy en la fruta
+[2025-10-17 18:26:05][INFO]: Esta es el item_pescado_fruta 1CERVEZA
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: EStoy en la fruta
+[2025-10-17 18:26:05][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: EStoy en el PESCADO
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:26:05][INFO]: EStoy en la fruta
+[2025-10-17 18:26:05][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:26:05][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:26:05][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:26:05][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:26:05][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:26:05][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:26:05][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:27:26][INFO]:  MCP server started on port
+[2025-10-17 18:27:26][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: EStoy en la fruta
+[2025-10-17 18:27:26][INFO]: Esta es el item_pescado_fruta 1CERVEZA
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3TOM. ARTESANA 6,00
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: EStoy en la fruta
+[2025-10-17 18:27:26][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: EStoy en el PESCADO
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import ,790 kg 9,75 €/kg 0,790 9,75 7,70
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:27:26][INFO]: EStoy en la fruta
+[2025-10-17 18:27:26][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:27:26][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:27:26][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:27:26][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:27:26][INFO]: Estos son los item, quantity, p_unit, import ,082 kg 2,90 €/kg 1,082 2,90 3,14
+[2025-10-17 18:27:26][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:27:26][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:31:47][INFO]:  MCP server started on port
+[2025-10-17 18:31:47][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: EStoy en la fruta
+[2025-10-17 18:31:47][INFO]: Esta es el item_pescado_fruta 1CERVEZA
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import 1 C E R V E Z A 3TOM. ARTESANA 6,00
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: EStoy en la fruta
+[2025-10-17 18:31:47][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: EStoy en el PESCADO
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import L U B I N A 0,790 9,75 7,70
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:31:47][INFO]: EStoy en la fruta
+[2025-10-17 18:31:47][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:31:47][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:31:47][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:31:47][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:31:47][INFO]: Estos son los item, quantity, p_unit, import 1 K A K I 1,082 2,90 3,14
+[2025-10-17 18:31:47][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:31:47][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:34:31][INFO]:  MCP server started on port
+[2025-10-17 18:34:31][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: EStoy en la fruta
+[2025-10-17 18:34:31][INFO]: Esta es el item_pescado_fruta 1CERVEZA
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: EStoy en la fruta
+[2025-10-17 18:34:31][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: EStoy en el PESCADO
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:34:31][INFO]: EStoy en la fruta
+[2025-10-17 18:34:31][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:34:31][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:34:31][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:34:31][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:34:31][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:34:31][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:34:31][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:42:19][INFO]:  MCP server started on port
+[2025-10-17 18:42:19][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: EStoy en la fruta
+[2025-10-17 18:42:19][INFO]: Esta es el item_pescado_fruta 1CERVEZA
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1CERVEZA 3TOM. ARTESANA 6,00
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: EStoy en la fruta
+[2025-10-17 18:42:19][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: EStoy en el PESCADO
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:42:19][INFO]: Esta es el item_pescado_fruta 1MACARRON
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1MACARRON 0,790 9,75 7,70
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1MACARRON 0,790 9,75 7,70
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:42:19][INFO]: EStoy en la fruta
+[2025-10-17 18:42:19][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:42:19][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:42:19][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:42:19][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:42:19][INFO]: Estos son los item, quantity, p_unit, import 1KAKI 1,082 2,90 3,14
+[2025-10-17 18:42:19][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:42:19][INFO]: Data saved to invoices_data.csv
+[2025-10-17 18:45:53][INFO]:  MCP server started on port
+[2025-10-17 18:45:53][INFO]: Estoy en extract_invoice_data
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import CERVEZA 1  5,40
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3 2,00 6,00
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import MACARRON 1  1,20
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: EStoy en el PESCADO
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:45:53][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:45:53][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-17 18:45:53][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-17 18:45:53][INFO]: EStoy en la fruta
+[2025-10-17 18:45:53][INFO]: Esta es el item_pescado_fruta KAKI
+[2025-10-17 18:45:53][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-17 18:45:53][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-17 18:45:53][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-17 18:45:53][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-17 18:45:53][INFO]: Saving data to invoices_data.csv
+[2025-10-17 18:45:53][INFO]: Data saved to invoices_data.csv
+[2025-10-20 16:05:54][INFO]:  MCP server started on port
+[2025-10-20 16:05:54][INFO]: Estoy en extract_invoice_data
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import CERVEZA 1  5,40
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3 2,00 6,00
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import MACARRON 1  1,20
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: EStoy en el PESCADO
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:05:54][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:05:54][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:05:54][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-20 16:05:54][INFO]: EStoy en la fruta
+[2025-10-20 16:05:54][INFO]: Esta es el item_pescado_fruta KAKI
+[2025-10-20 16:05:54][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-20 16:05:54][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:05:54][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:05:54][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:05:54][INFO]: Saving data to invoices_data.csv
+[2025-10-20 16:05:54][INFO]: Data saved to invoices_data.csv
+[2025-10-20 16:11:24][INFO]:  MCP server started on port
+[2025-10-20 16:11:24][INFO]: Estoy en extract_invoice_data
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import CERVEZA 1  5,40
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1  2,00
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2 0,80 1,60
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1  3,85
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3 2,00 6,00
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1  4,54
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1  2,00
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1  5,24
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1  3,92
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1  2,90
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import MACARRON 1  1,20
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1  1,45
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1  2,40
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1  1,00
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1  1,50
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1  1,20
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1  1,20
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2 1,40 2,80
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1  2,90
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1  3,40
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: EStoy en el PESCADO
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:11:24][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:11:24][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:11:24][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-20 16:11:24][INFO]: EStoy en la fruta
+[2025-10-20 16:11:24][INFO]: Esta es el item_pescado_fruta KAKI
+[2025-10-20 16:11:24][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-20 16:11:24][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:11:24][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:11:24][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:11:24][INFO]: Saving data to invoices_data.csv
+[2025-10-20 16:11:24][INFO]: Data saved to invoices_data.csv
+[2025-10-20 16:22:45][INFO]:  MCP server started on port
+[2025-10-20 16:22:45][INFO]: Estoy en extract_invoice_data
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf P. Unit Importe
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1CERVEZA 5,40
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para CERVEZA
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import CERVEZA 1.0 5,40 5,40
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PURE DE PATATAS 2,00
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PURE DE PATATAS
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PURE DE PATATAS 1.0 2,00 2,00
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 2CALDO POLLO 0,80 1,60
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import CALDO POLLO 2.0 0,80 1,60
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1ACEITE OLIVA 0`4 3,85
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para ACEITE OLIVA 0`4
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import ACEITE OLIVA 0`4 1.0 3,85 3,85
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 3TOM. RECETA ARTESANA 2,00 6,00
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import TOM. RECETA ARTESANA 3.0 2,00 6,00
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1LONGANIZA POLLO 4,54
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para LONGANIZA POLLO
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import LONGANIZA POLLO 1.0 4,54 4,54
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1CRUNCHY CHICKEN 2,00
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para CRUNCHY CHICKEN
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import CRUNCHY CHICKEN 1.0 2,00 2,00
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1SOLOMILLO POLLO S/G 5,24
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para SOLOMILLO POLLO S/G
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import SOLOMILLO POLLO S/G 1.0 5,24 5,24
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1LOMO ADOBADO 3,92
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para LOMO ADOBADO
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import LOMO ADOBADO 1.0 3,92 3,92
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1LASAÑA DE POLLO 2,90
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para LASAÑA DE POLLO
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import LASAÑA DE POLLO 1.0 2,90 2,90
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1MACARRON 1,20
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para MACARRON
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import MACARRON 1.0 1,20 1,20
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1TORREZNO BBQ 1,45
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para TORREZNO BBQ
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import TORREZNO BBQ 1.0 1,45 1,45
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1ALMENDRA TOSTADA SAL 2,40
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para ALMENDRA TOSTADA SAL
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import ALMENDRA TOSTADA SAL 1.0 2,40 2,40
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1MAIZ FRITO CRUJIENTE 1,00
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para MAIZ FRITO CRUJIENTE
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import MAIZ FRITO CRUJIENTE 1.0 1,00 1,00
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PATATA VAPOR 1,50
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PATATA VAPOR
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PATATA VAPOR 1.0 1,50 1,50
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PATATAS SERRANO 1,20
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PATATAS SERRANO
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PATATAS SERRANO 1.0 1,20 1,20
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PATATAS CAMPESTRES 1,20
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PATATAS CAMPESTRES
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PATATAS CAMPESTRES 1.0 1,20 1,20
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 2TORTELLINI CARNE 1,40 2,80
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import TORTELLINI CARNE 2.0 1,40 2,80
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PIZZA JAMÓN SERRANO 2,90
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PIZZA JAMÓN SERRANO
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PIZZA JAMÓN SERRANO 1.0 2,90 2,90
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1PIZZA CARBONARA FAM 3,40
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para PIZZA CARBONARA FAM
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import PIZZA CARBONARA FAM 1.0 3,40 3,40
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf PESCADO
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: EStoy en el PESCADO
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf LUBINA
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:22:45][INFO]: Esta es el item_pescado_fruta LUBINA
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 0,790 kg 9,75 €/kg 7,70
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:22:45][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import LUBINA 0,790 9,75 7,70
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1KAKI
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta False
+[2025-10-20 16:22:45][INFO]: Esta es el item_pescado_fruta 1KAKI
+[2025-10-20 16:22:45][INFO]: EStoy en la fruta
+[2025-10-20 16:22:45][INFO]: Esta es el item_pescado_fruta KAKI
+[2025-10-20 16:22:45][INFO]: Esta es la linea del pdf 1,082 kg 2,90 €/kg 3,14
+[2025-10-20 16:22:45][INFO]: Esta es el valor de pescado_fruta True
+[2025-10-20 16:22:45][INFO]: Actualizo p_unit con el importe para ,082 kg 2,90 €/kg
+[2025-10-20 16:22:45][INFO]: EStoy en la segunda excepcion de pescado y fruta
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:22:45][INFO]: Estos son los item, quantity, p_unit, import KAKI 1,082 2,90 3,14
+[2025-10-20 16:22:45][INFO]: Saving data to invoices_data.csv
+[2025-10-20 16:22:45][INFO]: Data saved to invoices_data.csv
