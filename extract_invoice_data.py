@@ -2,7 +2,7 @@ import logging
 import re
 import pandas as pd
 from PyPDF2 import PdfReader
-
+import unicodedata
 
 
 logger = logging.getLogger(__name__)
@@ -15,6 +15,10 @@ logging.basicConfig(
         logging.StreamHandler()
     ]
 )
+def _norma(s: str) -> str:
+    """Normalize string: remove accents, convert to ASCII and uppercase."""
+    return unicodedata.normalize("NFKD", (s or "")).encode("ascii", "ignore").decode("ascii").upper()
+
 
 def extract_invoice_data(pdf_path: str): 
     # """ 
@@ -64,13 +68,22 @@ def extract_invoice_data(pdf_path: str):
 
         day, month, year = date.split("/")
 
-        try:
+        # try:
+        #     items_text = text.split("Descripción")[1].split("TOTAL")[0]
+        # except IndexError:
+        #     try:
+        #         items_text = text.split("FACTURA SIMPLIFICADA")[1].split("TOTAL")[0]
+        #     except IndexError:
+        #         return pd.DataFrame()
+
+        items_text = ""
+        if "Descripción" in text:
             items_text = text.split("Descripción")[1].split("TOTAL")[0]
-        except IndexError:
-            try:
-                items_text = text.split("FACTURA SIMPLIFICADA")[1].split("TOTAL")[0]
-            except IndexError:
-                return pd.DataFrame()
+        elif "FACTURA SIMPLIFICADA" in text:
+            items_text = text.split("FACTURA SIMPLIFICADA")[1].split("TOTAL")[0]
+        else:
+            logger.warning(f"Could not find items section in {pdf_path}")
+            return pd.DataFrame()
 
         lines = items_text.strip().split("\n")
         data = []
@@ -78,39 +91,96 @@ def extract_invoice_data(pdf_path: str):
 
         for line in lines:
             # ...existing code...
-            logger.info("Esta es la linea del pdf %s", line)
-            logger.info("Esta es el valor de pescado_fruta %s", pescado_fruta)
+            # logger.info("Esta es la linea del pdf %s", line)
+            # logger.info("Esta es el booleande pescado_fruta %s", pescado_fruta)
             # ...existing code...
-            if "Descripción" in line or "P. Unit" in line or "Importe" in line:
+            # normalize line to handle case, accents and minor punctuation differences
+            norm_line = _norma(line)
+            logger.info("Esta es la linea normalizada %s", norm_line)
+            #print(repr(line))
+
+            skip_keywords = ("DESCRIPCION", "P. UNIT", "P UNIT", "PARKING", "IMPORTE", "ENTRADA", "SALIDA")
+            if any(k in norm_line for k in skip_keywords):
+                logger.info("Skipping marker line: %s", line)
                 continue
 
             if "PESCADO" in line:
                 pescado_fruta = True
                 logger.info("EStoy en el PESCADO")
+                logger.info("Esta es el boolean de pescado_fruta %s", pescado_fruta)
                 continue
            
-            parts = line.strip().split()
+            parts = norm_line.strip().split()
 
-            if len(parts) < 2 and pescado_fruta is True:
-                item_pescado_fruta = parts[0]
+            # In case Pescado, in the line next we have the name of the Pescado and save it in item_pescado_fruta
+
+            if len(parts) < 4 and pescado_fruta is True:
+                item_pescado_fruta = " ".join(parts)
                 print("Estas son las partes: %s", parts)
                 logger.info("Esta es el item_pescado_fruta %s", item_pescado_fruta)
                 continue
 
-            if len(parts) < 2:
+            # Handle FRUTA exception, in this case we have the name of the Fruta alone, but in this format "1KAKI"
+            # We separate 1 and KAKI that we save in item_pescado_fruta
+
+            # if len(parts) < 2:
+            #     pescado_fruta = True
+            #     item_pescado_fruta_bruto = parts[0]
+            #     print("Estas son las partes: %s", parts)
+            #     logger.info("Esta es el item_pescado_fruta %s", item_pescado_fruta_bruto)
+            #     match = re.match(r"^(\d+)(.*)", item_pescado_fruta_bruto)
+            #     if match:
+            #         item_pescado_fruta = match.group(2)
+            #     logger.info("EStoy en la fruta")
+            #     logger.info("Esta es el item_pescado_fruta %s", item_pescado_fruta)
+            #     continue
+
+            importe = parts[-1] 
+            if not re.match(r"^\d+,\d+$", importe):
                 pescado_fruta = True
-                item_pescado_fruta_bruto = parts[0]
+                item_pescado_fruta_quantity = parts.copy()  # keep a modifiable copy
                 print("Estas son las partes: %s", parts)
-                logger.info("Esta es el item_pescado_fruta %s", item_pescado_fruta_bruto)
-                match = re.match(r"^(\d+)(.*)", item_pescado_fruta_bruto)
+                logger.info("Esta es el item_pescado_fruta_quantity  %s", item_pescado_fruta_quantity )
+                
+                # operate on the first token (string), not on the whole list
+                first_token = item_pescado_fruta_quantity[0] if item_pescado_fruta_quantity else ""
+                
+                #match = re.match(r"^(\d+)(.*)", first_token )
+                match = re.match(r"^(\d+(?:[.,]\d+)?)(.*)", first_token)
+
                 if match:
-                    item_pescado_fruta = match.group(2)
+                    logger.info("estoy en el if del match")
+                    remainder = match.group(2).strip()
+                    logger.info("Este es el remainder %s", remainder)
+                    if remainder:
+                        logger.info("Estoy en el if del remainder %s", remainder)
+                        # replace the token with the remainder (part of the item name)
+                        item_pescado_fruta_quantity[0] = remainder
+                    else:
+                        logger.info("Estoy en el else del remainder")
+                        # token was only the quantity, remove it
+                        item_pescado_fruta_quantity.pop(0)
+
+                # build a reasonable item name from available tokens
+                if len(item_pescado_fruta_quantity) >= 2:
+                    logger.info("Estoy en el if del len =2")
+                    # prefer first two tokens as item name if present
+                    item_pescado_fruta = " ".join(item_pescado_fruta_quantity[:2])
+                else:
+                    logger.info("Estoy en el else del len =2")
+                    item_pescado_fruta = " ".join(item_pescado_fruta_quantity)
+
+                # if match:
+                #     logger.info("estoy en el if del match")
+                #     item_pescado_fruta_quantity = match.group(2)
+                #     item_pescado_fruta = item_pescado_fruta_quantity
+                # if len(parts) > 1:
+                #     logger.info("estoy en el if del len")
+                #     item_pescado_fruta_quantity[0] = item_pescado_fruta
+                #     item_pescado_fruta_quantity[1] = parts[1]
+                #     item_pescado_fruta = " ".join(item_pescado_fruta_quantity)
                 logger.info("EStoy en la fruta")
                 logger.info("Esta es el item_pescado_fruta %s", item_pescado_fruta)
-                continue
-
-            importe = parts[-1]
-            if not re.match(r"^\d+,\d+$", importe):
                 continue
             
             p_unit = ""
@@ -124,8 +194,17 @@ def extract_invoice_data(pdf_path: str):
                 continue
 
             quantity_str = item_parts[0]
-            match = re.match(r"^(\d+)(.*)", quantity_str)
+            # match = re.match(r"^(\d+)(.*)", quantity_str)
+            # capture only the first digit in group 1, remainder (including further digits) in group 2
+            match = re.match(r"^(\d)(.*)", quantity_str)
             if match:
+                quantity_string = match.group(1)
+                item_parts[0] = match.group(2)
+                if not item_parts[0]:
+                    item_parts.pop(0)
+            else:
+                # No leading quantity found — default to 1
+                quantity_string = "1"
                 quantity_string = match.group(1)
                 item_parts[0] = match.group(2)
                 if not item_parts[0]:
@@ -142,12 +221,14 @@ def extract_invoice_data(pdf_path: str):
 
             if p_unit == "" and quantity == 1:
                 p_unit = importe
-                logger.info("Actualizo p_unit con el importe para %s", item)
+                
 
-            # in case of Pescado, we are going to the next line to get quantity, p_unit and importe
+            # in case of Pescado and FRUTA, we are going to have the same next line
+            # where we get the quantity, p_unit and importe
 
             if len(parts) == 5 and pescado_fruta is True:
                 logger.info("EStoy en la segunda excepcion de pescado y fruta")
+                logger.info("Estoy en la linea %s", line)
                 item = item_pescado_fruta
                 quantity = parts[0]
                 p_unit = parts[2]
@@ -155,16 +236,12 @@ def extract_invoice_data(pdf_path: str):
                 pescado_fruta = False
                 item_pescado_fruta = ""
                 logger.info("Estos son los item, quantity, p_unit, import %s %s %s %s", item, quantity, p_unit, importe)
-                                
-            
-            
-            logger.info("Estos son los item, quantity, p_unit, import %s %s %s %s", item, quantity, p_unit, importe)
-            item = item.replace("Ã³", "o").replace("Ã¡", "a").replace("Ã©", "e").replace("Ã-", "i").replace("Ãº", "u")
-            
             category = "Unknown"
-            data.append([vendor, year, month, day, quantity, item, p_unit, category, importe])
+            data.append([vendor, year, month, day, quantity, item, category, p_unit, importe])
 
-        df = pd.DataFrame(data, columns=["vendor", "year", "month", "day", "quantity", "item", "P.unit", "category", "importe"])
+            logger.info("Estos son los item, quantity, p_unit, import %s %s %s %s", item, quantity, p_unit, importe)
+
+        df = pd.DataFrame(data, columns=["vendor", "year", "month", "day", "quantity", "item", "category", "P.unit", "importe"])
         return df
     except Exception as e:
         logger.error("Error processing %s: %s", pdf_path, e)
@@ -175,7 +252,7 @@ if __name__ == "__main__":
     logger.info(" MCP server started on port")
     print(" MCP server started on port")
 
-    pdf_path = "invoices/20251013 Mercadona 67,34 €.pdf"
+    pdf_path = "invoices/20241024 Mercadona 133,46 €.pdf"
     invoices_csv_filename = "invoices_data.csv"
 
 
